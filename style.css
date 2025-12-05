@@ -1,0 +1,77 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: #212121;
+    color: #edd8d8;
+    font-family: Arial,  sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    padding: 20px;
+    background-color: black;
+    border-radius: 10px;
+    box-shadow: 0 0 10px 10px rgba(0, 235, 243, 0.5);
+ display: flex;
+ align-items: center;
+ justify-content: center;
+    flex-direction: column;
+}
+h1{
+    font-weight: bold;
+    align-items: center;
+}
+.poll{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+.option{
+    margin-bottom: 10px;
+    
+}
+input[type="radio"]{
+     margin-right: 10px;
+    display: none;
+}
+label{
+    cursor: pointer;
+    padding: 10px  10px ;
+    background-color: rgba(4, 4, 4, 0.5);
+    border: 2px rgba(0, 235, 243, 0.5) solid;
+    border-radius: 5px;
+    display: inline-block;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+label:hover{
+    background-color: rgba(7, 228, 236, 0.3);
+}
+
+
+input[type="radio"]:checked + label{
+    background-color: rgb(7, 228, 236);
+    color: black;
+    font-weight: bold;
+}
+button{
+    background-color: black;
+    border: 1px solid rgb(7, 228, 236);
+    padding: 10px 50px;
+    
+    border-radius: 5px;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgba(7, 228, 236, 0.3);
+    color: rgb(255, 255, 255);
+}
+button:active{
+    background-color: rgb(7, 228, 236);
+    color: black;
+}
