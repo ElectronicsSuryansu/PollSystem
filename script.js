@@ -54,3 +54,4 @@ function displayResults(){
 function getTotalVotes(){
     return options.reduce((total,opt)=> total + opt.votes,0);
 }
+displayResults();
