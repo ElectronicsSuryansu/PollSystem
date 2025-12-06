@@ -53,7 +53,7 @@ label:hover{
 
 
 input[type="radio"]:checked + label{
-    background-color: rgb(7, 228, 236);
+    background-color: rgba(7, 228, 236, 0.853);
     color: black;
     font-weight: bold;
 }
@@ -72,6 +72,49 @@ button:hover{
     color: rgb(255, 255, 255);
 }
 button:active{
-    background-color: rgb(7, 228, 236);
+    background-color: rgba(7, 228, 236, 0.853);
     color: black;
+}
+.result {
+    margin-top: 20px;
+   
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+.option-result {
+    display: flex;
+
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.option-text {
+    
+    font-weight: bold;
+}
+
+.bar-container {
+   
+    background-color: rgba(7, 228, 236, 0.233);
+    height: 10px;
+    margin-left: 20px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.bar {
+    height: 100%;
+    background-color:rgba(7, 228, 236, 0.853);
+    transition: 0.3s width ease-in-out;
+}
+
+.percentage {
+   
+    margin-left: 10px;
 }
